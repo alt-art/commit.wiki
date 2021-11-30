@@ -1,1 +1,0 @@
-# Using `commit` with the default pattern
