@@ -1,1 +1,1 @@
-# Usage
+# Using `commit` with the default commit conventional
