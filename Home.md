@@ -7,6 +7,7 @@ Here we have **usage instructions** and **customization documentation**.
 The default commit pattern is an old version of [angular commit message format](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#-commit-message-format), but you can make a custom pattern and send it to the command to override the default, see the customization section of the wiki.
 
 In your terminal, you can just pass the command `commit` and the command will give you a selection of types of commits.
+In this case, I chose feat.
 
 ```
 - What type of commit you will made?
@@ -21,6 +22,7 @@ v test - Adding missing tests or correcting existing tests
 ```
 
 When you select a type, the command will ask you if you want to add a scope.
+In this case, I chose none for no scope.
 
 ```
 - What type of commit you will made? feat - A new feature
@@ -33,6 +35,7 @@ When you select a type, the command will ask you if you want to add a scope.
 In the default configuration file, there are no default scopes because it will depend on the project you are working on.
 
 If you select `custom`, the program will ask you to enter the scope name, after that it will ask you to enter the commit description.
+In commit description, I wrote, “Now you can use commit to make patterned commits in your repo”.
 
 ```
 - What type of commit you will made? feat - A new feature
@@ -40,16 +43,18 @@ If you select `custom`, the program will ask you to enter the scope name, after 
 - Write a SHORT, IMPERATIVE tense description of the change:
 ```
 Afterward that, it will give you the option to put a message body.
+I just skipped this field, pressing return.
 
 ```
 - What type of commit you will made? feat - A new feature
 - What scope of commit you will made? (Optional) none - No scope
-- Write a SHORT, IMPERATIVE tense description of the change: Now you can use commit to padronize commits in your repo
+- Write a SHORT, IMPERATIVE tense description of the change: Now you can use commit to make patterned commits in your repo
 - Provide a LONGER description of the change (optional):
 [Commit body. Press Enter to skip]
 ```
 
 Afterward that, the command will give you the option to put a footer message.
+I wrote #2 to make refer to an issue.
 
 ```
 - What type of commit you will made? feat - A new feature
