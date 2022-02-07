@@ -178,6 +178,14 @@ Now you can replace the default configuration fields with yours.
   >
   > The `custom` scope is used to create a custom commit scope, and the `none` scope is used to create a commit without scope.
 
+- **skip_commit** `array` (not required):
+
+    List of commit fields that will be skipped.
+
+    Example: `"skip_commit": ["commit_body", "commit_footer"]`
+
+    > Possible values: `"commit_type", "commit_scope", "commit_description", "commit_body", "commit_footer"`
+
 - **msg** `object` (required):
 
   Message configuration.
