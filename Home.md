@@ -86,7 +86,7 @@ feat: Now you can use commit to padronize commits in your repo
 
 ## Using custom configuration file
 
-By default, the application will check if exists a file called `commit.json` in the current directory (project directory) to create one, copy the [commit-default.json](https://raw.githubusercontent.com/alt-art/commit/main/commit-default.json) to the project directory.
+By default, the application will check if exists a file called `commit.json` in the current directory (project directory) to create one, use the command `commit --init` in the project directory.
 
 You can create a global configuration file called `commit.json` and it will be used by the application in all your projects.
 
@@ -94,10 +94,10 @@ You can create a global configuration file called `commit.json` and it will be u
 
 `%APPDATA%/commit/commit.json` (Windows)
 
-`~/Library/Application Support/commit/commit.json` (Mac)
+`~/Library/Application\ Support/commit/commit.json` (Mac)
 
 ```sh
-curl -o commit.json https://raw.githubusercontent.com/alt-art/commit/main/commit-default.json
+commit --init
 ```
 
 Now you can replace the default configuration fields with yours.
@@ -176,7 +176,7 @@ Now you can replace the default configuration fields with yours.
 
   > **Note**: The `none` scope and the `custom` scope are keywords and cannot be used as commit scope.
   >
-  > The `custom` scope is used to create a custom commit scope and the `none` scope is used to create a commit without scope.
+  > The `custom` scope is used to create a custom commit scope, and the `none` scope is used to create a commit without scope.
 
 - **msg** `object` (required):
 
