@@ -109,18 +109,18 @@ Now you can replace the default configuration fields with yours.
 
   Example: `"config": {...}` (required)
 
-  - **subject_separator**: `string, default ': '` (required):
+  - **subject_separator**: `string, default ": "` (required):
 
     This is the subject separator.
 
     Example: `"subject_separator": "| "` will be `feat(scope)| this is a new feature`
 
-  - **scope_prefix**: `string, default '('` (required):
+  - **scope_prefix**: `string, default "("` (required):
     This is the commit scope prefix.
 
     Example: `"scope_prefix": "["` will be `feat[scope): this is a new feature`
 
-  - **scope_suffix**: `string, default ')'`:
+  - **scope_suffix**: `string, default ")"`:
 
     This is the commit scope suffix.
 
