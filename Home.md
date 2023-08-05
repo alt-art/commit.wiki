@@ -105,7 +105,7 @@ Now you can replace the default configuration fields with yours.
 ### Fields
 
 - **config**: `object`:
-  Prefix and suffix configuration.
+  Prefix and suffix configuration and other configurations.
 
   Example: `"config": {...}` (required)
 
@@ -137,6 +137,14 @@ Now you can replace the default configuration fields with yours.
     This is the commit type suffix.
 
     Example: `"type_suffix": "**"` will be `feat**(scope): this is a new feature`
+
+  - **pre_commit**: `string, default none` (not required):
+
+    Will run a script before the commit. The common use is to run tests before the commit or format the code.
+
+    > **Note**: On script execution will be passed the commit message as a environment variable called `MSG`.
+
+    Example: `"pre_commit": "./scripts/pre-commit.sh"`
 
 - **commit_types**: `array` (required):
 
