@@ -9,7 +9,7 @@ The default commit pattern is an old version of [angular commit message format](
 In your terminal, you can just pass the command `commit` and the command will give you a selection of types of commits.
 In this case, I chose feat.
 
-```
+```text
 - What type of commit you will made?
 > feat - A new feature
   fix - A bug fix
@@ -24,7 +24,7 @@ v test - Adding missing tests or correcting existing tests
 When you select a type, the command will ask you if you want to add a scope.
 In this case, I selected none for no scope.
 
-```
+```text
 - What type of commit you will made? feat - A new feature
 - What scope of commit you will made? (Optional)
 > custom - Custom scope
@@ -37,7 +37,7 @@ In the default configuration file, there are no default scopes because it will d
 If you select `custom`, the program will ask you to enter the scope name, after that it will ask you to enter the commit description.
 In commit description, I wrote, “Now you can use commit to make patterned commits in your repo”.
 
-```
+```text
 - What type of commit you will made? feat - A new feature
 - What scope of commit you will made? (Optional) none - No scope
 - Write a SHORT, IMPERATIVE tense description of the change:
@@ -46,7 +46,7 @@ In commit description, I wrote, “Now you can use commit to make patterned comm
 Afterward that, it will give you the option to put a message body.
 I just skipped this field, pressing return.
 
-```
+```text
 - What type of commit you will made? feat - A new feature
 - What scope of commit you will made? (Optional) none - No scope
 - Write a SHORT, IMPERATIVE tense description of the change: Now you can use commit to make patterned commits in your repo
@@ -57,7 +57,7 @@ I just skipped this field, pressing return.
 Afterward that, the command will give you the option to put a footer message.
 I wrote #2 to make refer to an issue.
 
-```
+```text
 - What type of commit you will made? feat - A new feature
 - What scope of commit you will made? (Optional) none - No scope
 - Write a SHORT, IMPERATIVE tense description of the change: Now you can use commit to padronize commits in your repo
@@ -68,7 +68,7 @@ I wrote #2 to make refer to an issue.
 
 After that, the command will ask you if you want to apply the commit.
 
-```
+```text
 - What type of commit you will made? feat - A new feature
 - What scope of commit you will made? (Optional) none - No scope
 - Write a SHORT, IMPERATIVE tense description of the change: Now you can use commit to padronize commits in your repo
@@ -107,15 +107,15 @@ Now you can replace the default configuration fields with yours.
 - **config**: `object`:
   Prefix and suffix configuration and other configurations.
 
-  Example: `"config": {...}` (required)
+  Example: `"config": {...}`
 
-  - **subject_separator**: `string, default ": "` (required):
+  - **subject_separator**: `string, default ": "`:
 
     This is the subject separator.
 
     Example: `"subject_separator": "| "` will be `feat(scope)| this is a new feature`
 
-  - **scope_prefix**: `string, default "("` (required):
+  - **scope_prefix**: `string, default "("`:
     This is the commit scope prefix.
 
     Example: `"scope_prefix": "["` will be `feat[scope): this is a new feature`
@@ -124,21 +124,21 @@ Now you can replace the default configuration fields with yours.
 
     This is the commit scope suffix.
 
-    Example: `"scope_suffix": "]"` will be `feat(scope]: this is a new feature` (required)
+    Example: `"scope_suffix": "]"` will be `feat(scope]: this is a new feature`
 
-  - **type_prefix**: `string, default none` (not required):
+  - **type_prefix**: `string, default none`:
 
     This is the commit type prefix.
 
     Example: `"type_prefix": "**"` will be `**feat(scope): this is a new feature`
 
-  - **type_suffix**: `string, default none` (not required):
+  - **type_suffix**: `string, default none`:
 
     This is the commit type suffix.
 
     Example: `"type_suffix": "**"` will be `feat**(scope): this is a new feature`
 
-  - **pre_commit**: `string, default none` (not required):
+  - **pre_commit**: `string, default none`:
 
     Will run a script before the commit. The common use is to run tests before the commit or format the code.
 
@@ -146,7 +146,7 @@ Now you can replace the default configuration fields with yours.
 
     Example: `"pre_commit": "./scripts/pre-commit.sh"`
 
-- **commit_types**: `array` (required):
+- **commit_types**: `array`:
 
   List of commit types.
 
@@ -164,7 +164,7 @@ Now you can replace the default configuration fields with yours.
 
     Example: `"description": "A new feature"`
 
-- **commit_scopes**: `array` (required):
+- **commit_scopes**: `array`:
 
   List of commit scopes.
 
@@ -186,7 +186,7 @@ Now you can replace the default configuration fields with yours.
   >
   > The `custom` scope is used to create a custom commit scope, and the `none` scope is used to create a commit without scope.
 
-- **skip_commit** `array` (not required):
+- **skip_commit** `array`:
 
     List of commit fields that will be skipped.
 
@@ -194,25 +194,25 @@ Now you can replace the default configuration fields with yours.
 
     > Possible values: `"commit_type", "commit_scope", "commit_description", "commit_body", "commit_footer"`
 
-- **msg** `object` (required):
+- **msg** `object`:
 
   Message configuration.
 
   Example: `"msg": {...}`
 
-  - **commit_type**: `string, default "What type of commit you will made?"` (required):
+  - **commit_type**: `string, default "What type of commit you will made?"`:
 
     This is the message to ask the user to select the commit type.
 
     Example: `"commit_type": "What type of commit you will made?"`
 
-  - **commit_scope**: `string, default "What scope of commit you will made? (Optional)"` (required):
+  - **commit_scope**: `string, default "What scope of commit you will made? (Optional)"`:
 
     This is the message to ask the user to select the commit scope.
 
     Example: `"commit_scope": "What scope of commit you will made? (Optional)"`
 
-  - **commit_description**: `string, default "Write a SHORT, IMPERATIVE tense description of the change:"` (required):
+  - **commit_description**: `string, default "Write a SHORT, IMPERATIVE tense description of the change:"`:
 
     This is the message to ask the user to write the commit description.
 
