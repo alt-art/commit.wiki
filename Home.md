@@ -86,7 +86,58 @@ feat: Now you can use commit to padronize commits in your repo
 
 ## Using custom configuration file
 
-By default, the application will check if exists a file called `commit.json` in the current directory (project directory) to create one, use the command `commit --init` in the project directory.
+The configuration file is a JSON file that contains the commit types, commit scopes, and other configurations.
+
+The default configuration looks like this:
+
+```json
+{
+  "config": {
+    "subject_separator": ": ",
+    "scope_prefix": "(",
+    "scope_suffix": ")",
+    "pre_commit": "./pre-commit.sh"
+  },
+  "commit_types": [
+    { "name": "feat", "description": "A new feature" },
+    { "name": "fix", "description": "A bug fix" },
+    { "name": "docs", "description": "Documentation only changes" },
+    {
+      "name": "style",
+      "description": "Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)"
+    },
+    {
+      "name": "refactor",
+      "description": "A code change that neither fixes a bug nor adds a feature"
+    },
+    {
+      "name": "perf",
+      "description": "A code change that improves performance"
+    },
+    {
+      "name": "test",
+      "description": "Adding missing tests or correcting existing tests"
+    },
+    {
+      "name": "chore",
+      "description": "Other changes that don't modify src or test files"
+    }
+  ],
+  "commit_scopes": [
+    { "name": "custom", "description": "Custom scope" },
+    { "name": "none", "description": "No scope" }
+  ],
+  "msg": {
+    "commit_type": "What type of commit you will made?",
+    "commit_scope": "What scope of commit you will made? (Optional)",
+    "commit_description": "Write a SHORT, IMPERATIVE tense description of the change:",
+    "commit_body": "Provide a LONGER description of the change (Optional):",
+    "commit_footer": "List any ISSUES CLOSED by this change E.g.: #31, #34 (Optional):"
+  }
+}
+```
+
+By default, the application will check if exists a file called `commit.json` in the current directory (project directory) or a global configuration file in the configuration directory of your OS.
 
 You can create a global configuration file called `commit.json` and it will be used by the application in all your projects.
 
@@ -96,11 +147,7 @@ You can create a global configuration file called `commit.json` and it will be u
 
 `~/Library/Application\ Support/commit/commit.json` (Mac)
 
-```sh
-commit --init
-```
-
-Now you can replace the default configuration fields with yours.
+The fields of the configuration file are explained in the [fields section](#fields).
 
 ### Fields
 
